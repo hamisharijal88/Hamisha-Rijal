@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamisha Rijal | Portfolio</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <style>
+        :root {
+            --primary: #2d3436;
+            --accent: #0984e3;
+            --text: #636e72;
+            --bg: #f5f6fa;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: var(--primary); margin: 0; background: var(--bg); }
+        header { background: #fff; padding: 4rem 2rem; text-align: center; border-bottom: 1px solid #ddd; }
+        .container { max-width: 1000px; margin: auto; padding: 2rem; }
+        h1 { margin: 0; font-size: 2.5rem; letter-spacing: 2px; text-transform: uppercase; }
+        .subtitle { color: var(--accent); font-weight: bold; margin-bottom: 2rem; display: block; }
+        
+        .section-title { border-left: 5px solid var(--accent); padding-left: 1rem; margin: 3rem 0 1.5rem; font-size: 1.5rem; }
+        
+        /* Grid Layout */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+        .card { background: #fff; padding: 1.5rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); transition: 0.3s; text-decoration: none; color: inherit; display: block; }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 8px 12px rgba(0,0,0,0.1); }
+        .card h3 { margin-top: 0; font-size: 1.1rem; color: var(--accent); }
+        .card p { font-size: 0.9rem; color: var(--text); }
+
+        .social-links { margin-top: 1rem; }
+        .social-links a { color: var(--primary); font-size: 1.5rem; margin: 0 10px; transition: 0.3s; }
+        .social-links a:hover { color: var(--accent); }
+
+        footer { text-align: center; padding: 3rem; color: var(--text); font-size: 0.8rem; }
+        .badge { background: #dfe6e9; padding: 4px 10px; border-radius: 20px; font-size: 0.7rem; text-transform: uppercase; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Hamisha Rijal</h1>
+    <span class="subtitle">Political Communication | Media Specialist | Documentary Maker</span>
+    <p>MA Student at University of Erfurt | HSE University Moscow Alumna</p>
+    <div class="social-links">
+        <a href="https://www.linkedin.com/in/hamisha-rijal-6b88a928a/" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://instagram.com/hamisha_rijal" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="http://hamisharijal.blogspot.com" target="_blank"><i class="fab fa-blogger"></i></a>
+        <a href="mailto:your-email@example.com"><i class="fas fa-envelope"></i></a>
+    </div>
+</header>
+
+<div class="container">
+    
+    <h2 class="section-title">Published Columns & Research</h2>
+    <div class="grid">
+        <a href="https://ekantipur.com/opinion/2025/04/15/lets-stop-the-view-tower-open-the-disaster-museum-59-03.html" class="card">
+            <span class="badge">Kantipur</span>
+            <h3>Stop the View Towers, Open Disaster Museums</h3>
+            <p>A critical look at Nepal's infrastructure and the need for institutional collective memory regarding the 2015 earthquake.</p>
+        </a>
+        <a href="https://www.ukaalo.com/opinion/20240808-collective-memory-cultural-memory/19363" class="card">
+            <span class="badge">Ukaalo</span>
+            <h3>Collective Memory & Cultural Identity</h3>
+            <p>Exploring how societies preserve their heritage through shared narratives.</p>
+        </a>
+        <a href="https://medium.com/@theplurals1/migration-in-crisis-trumps-immigration-policies-and-their-human-impact-e85423dc3067" class="card">
+            <span class="badge">Medium</span>
+            <h3>Migration in Crisis</h3>
+            <p>Analysis of US immigration policies and their humanitarian consequences.</p>
+        </a>
+    </div>
+
+    <h2 class="section-title">Film & Documentary Work</h2>
+    <div class="grid">
+        <a href="https://www.youtube.com/watch?v=X5LBvM4bAOI" class="card">
+            <span class="badge">Video Documentary</span>
+            <h3>A Day in the Life: HSE Moscow</h3>
+            <p>Produced for HSE University, documenting the international student experience in Russia.</p>
+        </a>
+        <a href="https://www.youtube.com/watch?v=UEgcohuG2Jw" class="card">
+            <span class="badge">Short Film</span>
+            <h3>Not Giving Up: Naomi Vera</h3>
+            <p>The sports journey of an international athlete, highlighting resilience and passion.</p>
+        </a>
+        <a href="https://www.youtube.com/watch?v=byo93vdBYvY" class="card">
+            <span class="badge">Cultural Exchange</span>
+            <h3>Sharing Cultures: Benin, Hungary, Nepal</h3>
+            <p>A collaborative project showcasing diverse global traditions among students in Moscow.</p>
+        </a>
+    </div>
+
+    <h2 class="section-title">Diplomacy & Media Coverage</h2>
+    <div class="grid">
+        <a href="https://rusnepal.com/archives/97235" class="card">
+            <h3>Nepal Embassy Moscow Event</h3>
+            <p>News coverage regarding diplomatic events at the Embassy of Nepal in Moscow.</p>
+        </a>
+        <a href="https://www.hse.ru/en/ba/media/news/463153198.html" class="card">
+            <h3>HSE Media Spotlight</h3>
+            <p>Featured interview and news regarding academic and media contributions at HSE University.</p>
+        </a>
+        <a href="https://drive.google.com/drive/folders/1aCpwWXyqyx0u8hoPX6Ns5-0_QyZqPIQN" class="card">
+            <h3>Photography & Interviews</h3>
+            <p>A curated collection of visual storytelling and field interview recordings.</p>
+        </a>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2024 Hamisha Rijal. Built for Political Communication & Media Excellence.</p>
+</footer>
+
+</body>
+</html>
